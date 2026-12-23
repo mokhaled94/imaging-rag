@@ -1,0 +1,30 @@
+{
+  "documents": 316,
+  "chunks": 689,
+  "results": {
+    "dense": {
+      "recall@1": 0.82,
+      "recall@5": 0.972,
+      "mrr@10": 0.885,
+      "ms_per_query": 21.4
+    },
+    "bm25": {
+      "recall@1": 0.829,
+      "recall@5": 0.953,
+      "mrr@10": 0.884,
+      "ms_per_query": 1.8
+    },
+    "hybrid": {
+      "recall@1": 0.854,
+      "recall@5": 0.981,
+      "mrr@10": 0.91,
+      "ms_per_query": 21.8
+    },
+    "rerank": {
+      "recall@1": 0.905,
+      "recall@5": 0.984,
+      "mrr@10": 0.938,
+      "ms_per_query": 620.7
+    }
+  }
+}
